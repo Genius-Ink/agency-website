@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 import "@fontsource-variable/space-grotesk";
 import "@fontsource-variable/dm-sans";
 import "@fontsource-variable/jetbrains-mono";
@@ -50,6 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Attribution />
         {children}
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
